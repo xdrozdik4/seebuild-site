@@ -1,21 +1,12 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SeeBuild — I See What I Build</title>
-  <meta name="description" content="SeeBuild is a camera-first AI construction quality-control platform designed for a wide range of smartphones and connected wearable devices. It detects deviations early and supports workers with visual, voice, and vibration guidance. Open to investors and licensing partners." />
-  <meta property="og:title" content="SeeBuild — I See What I Build" />
-  <meta property="og:description" content="Camera-first AI construction quality control for smartphones and connected wearables — designed to detect deviations early and guide teams through visual, voice, and vibration feedback." />
-  <meta property="og:type" content="website" />  
-  <meta property="og:url" content="https://seebuild.tech/" />
-<link rel="canonical" href="https://seebuild.tech/" />
-  <link rel="icon" type="image/png" href="favicon.png" />
-    <link rel="preconnect" href="https://googleapis.com" />
-  <link rel="preconnect" href="https://gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-
-  <style>
+<!doctype html>
+<html lang="en" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SeeBuild — Wall checks on Android | I See What I Build</title>
+<meta name="description" content="SeeBuild is an Android prototype for comparing walls with project drawings. Explore our research and propose a construction site for field testing.">
+<link rel="canonical" href="https://seebuild.tech/"><link rel="icon" href="favicon.png">
+<meta property="og:title" content="SeeBuild — I See What I Build"><meta property="og:type" content="website">
+<meta property="og:url" content="https://seebuild.tech/"><meta property="og:image" content="https://seebuild.tech/logo.png"><meta property="og:image:alt" content="SeeBuild">
+<meta property="og:description" content="Smartphone wall checks and voice guidance in development. Explore the Android prototype and proposed field trials.">
+<style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
@@ -319,522 +310,130 @@
       .footer-contact { justify-content: center; }
       .nav-tagline { display: none; }
     }
-  </style>
-</head>
-<body>
-
-<!-- NAV -->
-<nav>
-  <a href="#" class="nav-logo">
-    <img src="logo.png" alt="SeeBuild logo" />
-    <div class="nav-logo-wrap">
-      <span class="nav-logo-text">SeeBuild</span>
-      <span class="nav-tagline">I See What I Build</span>
-    </div>
-  </a>
-  <ul class="nav-links" id="navLinks">
-    <li><a href="#how">How It Works</a></li>
-    <li><a href="#ai">AI Engine</a></li>
-    <li><a href="#invest">Invest</a></li>
-    <li><a href="#contact" class="nav-cta">Get in Touch</a></li>
-  </ul>
-  <div class="burger" id="burger" aria-label="Menu">
-    <span></span><span></span><span></span>
-  </div>
-</nav>
-
-<!-- HERO -->
-<section class="hero">
-  <div class="hero-glow"></div>
-  <div class="hero-glow2"></div>
-  <div class="hero-content">
-    <div class="badge"><span class="badge-dot"></span>Open to Investors & Licensing Partners — 2027</div>
-    <div class="hero-brand">SeeBuild &nbsp;·&nbsp; <em>I See What I Build</em></div>
-    <h1>
-      Minimize Construction Errors<br />
-      with <span class="hl">AI + AR</span> —<br />
-      on <span class="hl2">Smartphones &amp; Wearables</span>
-    </h1>
-    <p>
-      Fewer errors means shorter build time and lower costs.
-      SeeBuild detects deviations from project documentation the moment they occur —
-      so nothing needs to be redone, and no one has to pay for someone else's mistake.
-    </p>
-    <div class="hero-btns">
-      <a href="#contact" class="btn-primary">Partner with SeeBuild</a>
-      <a href="#how" class="btn-secondary">How It Works →</a>
-    </div>
-    <div class="hero-stats">
-      <div class="stat">
-        <div class="stat-val">↓</div>
-        <div class="stat-label">Build Time</div>
-      </div>
-      <div class="stat">
-        <div class="stat-val g">↓</div>
-        <div class="stat-label">Construction Costs</div>
-      </div>
-      <div class="stat">
-        <div class="stat-val p">↓</div>
-        <div class="stat-label">Errors & Reworks</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- MISSION -->
-<div class="mission">
-  <p class="mission-quote">
-    SeeBuild's mission: <span>reduce construction errors to a minimum.</span><br />
-    Fewer errors — shorter timelines. Shorter timelines — lower costs.<br />
-    Because someone always pays for a mistake. SeeBuild makes sure it never gets that far.
-  </p>
-  <p class="mission-sub">
-    Built to be accessible to every builder on the planet — from a solo contractor to a global construction firm.
-  </p>
+  
+:root{--muted:#b0bed0;--accent2:#ad99ff;--border:#304156}
+html{scroll-padding-top:82px}body{font-family:Inter,system-ui,sans-serif;overflow-wrap:anywhere}
+a{color:var(--accent);text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #ffdb80;outline-offset:3px}
+section:not(.hero){padding:clamp(44px,6vw,86px) max(5%,calc((100% - 1120px)/2))}
+section:nth-child(even){background:var(--surface2)}section>p,details p,.example{color:var(--muted);max-width:78ch}
+.nav-links{gap:1.3rem;align-items:center}.langs{display:flex;gap:3px}.langs a{padding:8px;color:var(--muted);font-size:.86rem;text-decoration:none;font-weight:700;border-radius:7px}.langs a[aria-current]{background:#15425a;color:white}
+.burger{background:none;border:0;padding:10px}.nav-logo,.footer-logo{text-decoration:none}
+.hero h1{font-size:clamp(2rem,5vw,3.9rem);text-wrap:balance}.hero-content{max-width:980px}.hero p{max-width:700px}.hero h1 .hl{display:block}
+.btn-primary,.form-submit,.nav-links .nav-cta{background:#25caff;color:#061621}
+.section-title{line-height:1.2;text-wrap:balance}.status-grid{margin:2rem 0 0;grid-template-columns:repeat(3,minmax(0,1fr))}
+.status-card h3,.example h3{color:var(--accent)}#trust .status-card:first-child h3{color:var(--green)}#trust .status-card:nth-child(2) h3{color:#ff9696}#trust .status-card:last-child h3{color:#ffda85}
+.example{margin-top:2rem;padding:1.4rem 1.6rem;border-left:3px solid var(--accent);background:var(--surface);border-radius:0 14px 14px 0;max-width:none}
+blockquote{margin:1rem 0;color:white;font-size:1.1rem}.example strong{font-size:.88rem}
+details{margin-top:1rem;border-top:1px solid var(--border);padding-top:1rem}summary{cursor:pointer;color:var(--text);font-weight:600;padding:.4rem 0}summary::marker{color:var(--accent)}details p{margin:.55rem 0}
+.stats{display:flex;gap:2rem 5rem;flex-wrap:wrap;margin:1.8rem 0}.stats b{display:block;color:var(--accent);font-size:2.5rem}.about-wrap{max-width:900px;margin-top:1.5rem}.about-text p{margin-bottom:.7rem}
+#invest .hero-btns{margin-top:2rem;justify-content:start}.contact-wrap{margin:1.6rem 0 0;max-width:700px}form label{margin-top:1rem}form label:first-of-type{margin-top:0}.form-note{text-align:left;margin-bottom:1.3rem}select{color-scheme:dark}
+@media(max-width:960px){.nav-links{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;background:var(--bg);padding:1.4rem;max-height:calc(100dvh - 68px);overflow:auto}.burger{display:flex}.nav-links.open{display:flex}.langs{margin-left:auto;margin-right:6px}.status-grid{grid-template-columns:1fr}.roadmap-item{flex-wrap:wrap}.roadmap-badge{margin-left:0}footer{flex-wrap:wrap;gap:1rem}}
+@media(max-width:480px){.hero-btns a{width:100%;padding:.8rem}.hero{padding-top:92px}.contact-wrap,.status-card,.roadmap-item{padding:1.15rem}.nav-logo-text{font-size:1rem}.langs a{padding:8px 6px}.footer-contact{gap:.75rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style></head><body>
+<nav aria-label="SeeBuild">
+<a href="#top" class="nav-logo" translate="no"><img src="logo.png" alt=""><span class="nav-logo-wrap"><span class="nav-logo-text">SeeBuild</span><span class="nav-tagline">I See What I Build</span></span></a>
+<ul class="nav-links" id="navLinks">
+<li><a href="#how"><span data-uk="Як працює">How it works</span></a></li><li><a href="#ai"><span data-uk="Дослідження">Research</span></a></li><li><a href="#results"><span data-uk="Тести">Tests</span></a></li><li><a href="#roadmap"><span data-uk="План">Roadmap</span></a></li><li><a href="#contact" class="nav-cta"><span data-uk="Контакти">Contact</span></a></li></ul>
+<div class="langs" translate="no"><a href="?lang=uk" lang="uk" aria-label="Українська">UA</a><a href="?lang=en" lang="en" aria-label="English">EN</a></div>
+<button type="button" class="burger" id="burger" aria-controls="navLinks" aria-expanded="false" aria-label="Menu / Меню"><span></span><span></span><span></span></button></nav>
+<main id="top">
+<section class="hero"><div class="hero-glow"></div><div class="hero-glow2"></div><div class="hero-content">
+<div class="badge"><span class="badge-dot"></span><span data-uk="Прототип Android · Шукаємо майданчики для пілоту">Android prototype · Seeking pilot sites</span></div>
+<div class="hero-brand" translate="no"><em>SeeBuild</em> · I See What I Build</div>
+<h1><span data-uk="Помічайте помилки на будівництві">Spot construction errors</span> <span class="hl"><span data-uk="доки їх легко виправити">before they get expensive</span></span></h1>
+<p><span data-uk="Ми розробляємо SeeBuild, щоб будівельник міг навести камеру смартфона на конструкцію, порівняти її з кресленням і отримати голосову підказку під час роботи.">We’re building SeeBuild to compare what a smartphone camera sees with the project drawing and give crews spoken guidance while they work.</span></p>
+<div class="hero-btns"><a class="btn-primary pilot" href="#contact"><span data-uk="Запропонувати майданчик">Offer a pilot site</span></a><a class="btn-secondary" href="#how"><span data-uk="Як це працює">How it works</span></a><a class="btn-secondary" href="#invest"><span data-uk="Інвесторам і партнерам">Investors &amp; partners</span></a></div></div></section>
+<section id="how"><div class="section-tag"><span data-uk="З будівельної практики">A construction problem</span></div>
+<h2 class="section-title"><span data-uk="Чи стоїть стіна там, де її запроєктовано?">Is the wall where the drawing says it should be?</span></h2>
+<p><span data-uk="Перенести розмітку на підлозі можна за кілька хвилин. Перенесення готової стіни може вимагати демонтажу, нових матеріалів і додаткового часу. Наша перша ціль — помітити зміщення на 20 мм, доки бригада ще може його виправити.">Moving a line on the floor takes minutes. Moving a finished wall can mean demolition, new materials and delays. Our first goal is to catch a 20 mm offset while the crew can still correct it.</span></p>
+<div class="status-grid">
+<article class="status-card"><h3><span data-uk="1 · Обрати креслення">1 · Choose a drawing</span></h3><p><span data-uk="Вибрати потрібну сторінку PDF, перевірити масштаб і контрольні розміри.">Select the correct PDF page and check the scale and reference dimensions.</span></p></article>
+<article class="status-card"><h3><span data-uk="2 · Показати стіну">2 · Show the wall</span></h3><p><span data-uk="Показати стіну й опорну точку. Інший ракурс може допомогти розрізнити схожі стіни.">Frame the wall and a reference point. A second view may help distinguish similar walls.</span></p></article>
+<article class="status-card"><h3><span data-uk="3 · Почути підказку">3 · Hear the result</span></h3><p><span data-uk="Мета — озвучити обґрунтований висновок або пояснити, що ще потрібно показати камері.">The goal is to report a supported finding or explain what else the camera needs to see.</span></p></article>
 </div>
+<div class="example"><h3><span data-uk="Приклади голосових підказок · Запланований сценарій">Example voice prompts · Planned scenario</span></h3>
+<blockquote><span data-uk="«Стіна, ймовірно, зміщена на 20 міліметрів праворуч від проєктного положення. Перевірте розмітку».">“The wall appears to be 20 millimetres to the right of the design position. Check the layout.”</span></blockquote>
+<blockquote><span data-uk="«Недостатньо даних. Покажіть кут стіни з іншого ракурсу».">“Insufficient data. Show the corner of the wall from another angle.”</span></blockquote>
+<strong><span data-uk="Здатність смартфона виявити зміщення на 20 мм ще потрібно підтвердити незалежними польовими випробуваннями.">Detection of a 20 mm offset on a phone still requires independent field testing.</span></strong></div></section>
+<section id="status"><div class="section-tag"><span data-uk="Стан розробки">Development status</span></div><h2 class="section-title"><span data-uk="Що вже працює?">What works today?</span></h2>
+<div class="status-grid">
+<article class="status-card"><h3><span data-uk="Прототип Android">Android prototype</span></h3><p><span data-uk="Інтерфейс камери, голосові команди й вибір сторінки PDF. Програмні перевірки відхиляють ненадійний масштаб і скидають застарілі покази під час зміни сторінки.">Camera interface, voice commands and PDF page selection. Software checks reject unreliable scales and discard outdated readings when the selected page changes.</span></p></article>
+<article class="status-card"><h3><span data-uk="У розробці">In development</span></h3><p><span data-uk="Працюємо над зіставленням стін із кресленням, розпізнаванням конструкцій і прив’язкою вимірювань до потрібного проєкту та сеансу камери.">We’re working on matching walls to drawings, recognising construction elements and linking measurements to the right project and camera session.</span></p></article>
+<article class="status-card"><h3><span data-uk="Плануємо випробування">Field testing planned</span></h3><p><span data-uk="Плануємо порівняти результати смартфона з незалежними вимірами на об’єкті, зокрема коли система має попросити додаткові дані.">We plan to compare phone results with independent on-site measurements, including cases where the system should ask for more information.</span></p></article>
+</div></section>
+<section id="ai"><div class="section-tag"><span data-uk="Дослідження SeeBuild">SeeBuild research</span></div>
+<h2 class="section-title"><span data-uk="Як перевірити креслення за допомогою камери?">How can a camera check a drawing?</span></h2>
+<p><span data-uk="Поєднуємо комп’ютерний зір, геометрію та будівельний досвід. Розпізнати стіну — лише перший крок. Треба знайти саме цю стіну на плані, встановити масштаб і врахувати рух камери.">Our approach combines computer vision, geometry and construction experience. Recognising a wall is only the first step. We also need to identify the exact wall on the plan, establish scale and account for camera movement.</span></p>
 
-<!-- CURRENT DEVELOPMENT STATUS -->
-<section class="status-section" id="status">
-  <div class="centered">
-    <div class="section-tag">Current Development Status</div>
-    <div class="section-title">From Working Android Prototype to Field-Validated Platform</div>
-    <p class="section-sub">
-      SeeBuild is being developed in stages. The current prototype proves the mobile workflow,
-      while the construction AI, drawing comparison, sensor fusion, and wearable assistance
-      are being built and validated before wider deployment.
-    </p>
-  </div>
-  <div class="status-grid">
-    <div class="status-card">
-      <span class="status-state ready">Prototype Available</span>
-      <h3>Android Mobile Foundation</h3>
-      <p>Camera interface, voice interaction, multilingual support, location and weather context, and an offline-first application architecture.</p>
-    </div>
-    <div class="status-card">
-      <span class="status-state building">In Active Development</span>
-      <h3>Construction Intelligence</h3>
-      <p>Local object recognition, project drawing and BIM comparison, sensor-adaptive guidance, and a controlled continuous-learning pipeline.</p>
-    </div>
-    <div class="status-card">
-      <span class="status-state planned">Field Validation Planned</span>
-      <h3>Real-Site Pilots</h3>
-      <p>Accuracy, safety, workflow impact, and smartwatch-assisted guidance will be measured and validated on active construction sites.</p>
-    </div>
-  </div>
-</section>
 
-<!-- PROBLEM -->
-<section class="problem">
-  <div class="section-tag">The Problem</div>
-  <div class="section-title">Why Construction Errors Keep Costing Billions</div>
-  <div class="problem-grid">
-    <div class="problem-card">
-      <div class="problem-icon">💸</div>
-      <h3>10–20% of Budget Goes to Reworks</h3>
-      <p>Every error found after the fact costs several times more to fix. The earlier it's caught, the cheaper the correction.</p>
-    </div>
-    <div class="problem-card">
-      <div class="problem-icon">⏳</div>
-      <h3>Delays Compound Fast</h3>
-      <p>One undetected deviation triggers a chain reaction — rescheduling, material reorders, idle crews, and missed deadlines.</p>
-    </div>
-    <div class="problem-card">
-      <div class="problem-icon">👁️</div>
-      <h3>Manual Inspections Are Subjective</h3>
-      <p>Quality control depends on the individual inspector — not a consistent, objective standard that works every time.</p>
-    </div>
-    <div class="problem-card">
-      <div class="problem-icon">📂</div>
-      <h3>Control Arrives Too Late</h3>
-      <p>Most problems start as small deviations that go unnoticed — until fixing them means tearing out completed work.</p>
-    </div>
-  </div>
-</section>
-
-<!-- HOW IT WORKS -->
-<section id="how">
-  <div class="centered">
-    <div class="section-tag">Solution</div>
-    <div class="section-title">How SeeBuild Works</div>
-    <p class="section-sub">Three steps — from pointing your device to a cloud-archived report. No paperwork, no delays.</p>
-  </div>
-  <div class="steps-grid">
-    <div class="step">
-      <div class="step-num">1</div>
-      <h3>Point Your Device</h3>
-      <p>The smartphone acts as the main processing hub. Camera-first computer vision is designed to analyze walls, reinforcement, openings, geometry, and other site elements, while advanced AR or depth features activate only on supported hardware.</p>
-    </div>
-    <div class="step">
-      <div class="step-num">2</div>
-      <h3>Get Visual, Voice &amp; Wearable Feedback</h3>
-      <p>SeeBuild is designed to show deviations as visual overlays and provide short voice guidance. Connected smartwatches or headsets can add vibration and directional prompts when a worker's hands are occupied — for example, “move the formwork panel 5 cm to the right.”</p>
-    </div>
-    <div class="step">
-      <div class="step-num">3</div>
-      <h3>Auto-Report &amp; Sync</h3>
-      <p>An inspection report is designed to be generated automatically, stored locally when needed, and synchronized with the cloud when connectivity is available. The decision history remains available to authorized project stakeholders.</p>
-    </div>
-  </div>
-</section>
-
-<!-- AI ENGINE -->
-<section class="ai-engine" id="ai">
-  <div class="section-tag">SeeBuild AI</div>
-  <div class="section-title">A Hybrid AI Built on 20+ Years of Construction Reality</div>
-  <div class="ai-grid">
-    <div class="ai-text">
-      <h3>An AI grounded in construction experience — improved through controlled, validated learning</h3>
-      <p>
-        SeeBuild has its own AI engine, designed from the ground up with the engineering philosophy
-        described in the book <em>"SeeBuild: I See What I Build"</em>. The AI doesn't automate decisions —
-        it automates observation, so human judgment stays exactly where it belongs.
-      </p>
-      <p>
-        From day one, the system is designed to use a structured knowledge base of construction standards.
-        New site data can improve the system only through a controlled continuous-learning pipeline,
-        with validation before any candidate model replaces the stable production model.
-      </p>
-    </div>
-    <div class="ai-features">
-      <div class="ai-feature">
-        <div class="ai-feature-icon">🌍</div>
-        <div>
-          <h4>Country-Aware Building Codes</h4>
-          <p>Automatically applies local standards — Ukrainian DBN in Ukraine, IBC in the USA, Eurocodes in Europe. The right code, in the right place, at the right moment.</p>
-        </div>
-      </div>
-      <div class="ai-feature">
-        <div class="ai-feature-icon">🧠</div>
-        <div>
-          <h4>Controlled Continuous Learning</h4>
-          <p>Difficult or uncertain site cases can be collected for review and retraining. No model update is promoted until it passes defined validation and safety checks.</p>
-        </div>
-      </div>
-      <div class="ai-feature">
-        <div class="ai-feature-icon">🤫</div>
-        <div>
-          <h4>Silent Until It Matters</h4>
-          <p>No signal means the process is within limits. When attention is needed, SeeBuild speaks briefly and precisely — no noise, no distraction.</p>
-        </div>
-      </div>
-      <div class="ai-feature">
-        <div class="ai-feature-icon">⚖️</div>
-        <div>
-          <h4>Decisions Stay Human</h4>
-          <p>The AI shows risks and trajectories — but never replaces the engineer. Responsibility stays with the person. SeeBuild supports thinking, not substitutes it.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- VALUE BY ROLE -->
-<section class="value">
-  <div class="section-tag">For Whom</div>
-  <div class="section-title">Every Role Gets What It Needs</div>
-  <div class="roles-grid">
-    <div class="role-card">
-      <div class="role-label">General Contractor</div>
-      <h3>Fewer Reworks — Better Margins</h3>
-      <ul class="role-list">
-        <li>Errors caught before concrete is poured</li>
-        <li>No more paying for someone else's mistake</li>
-        <li>Faster handover, fewer penalty clauses</li>
-      </ul>
-    </div>
-    <div class="role-card">
-      <div class="role-label">Developer</div>
-      <h3>Transparent Quality Control</h3>
-      <ul class="role-list">
-        <li>Real-time AR inspection reports</li>
-        <li>Objective data instead of verbal assurances</li>
-        <li>Lower risk, fewer buyer complaints</li>
-      </ul>
-    </div>
-    <div class="role-card">
-      <div class="role-label">Site Supervisor</div>
-      <h3>Inspections Without the Paperwork</h3>
-      <ul class="role-list">
-        <li>Standardized checks instead of freeform notes</li>
-        <li>Auto-logged defects with full context</li>
-        <li>Complete deviation history per project</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- BENEFITS -->
-<section id="results">
-  <div class="centered">
-    <div class="section-tag">Target Impact</div>
-    <div class="section-title">Pilot Targets When Errors Are Caught Early</div>
-    <p class="section-sub">The figures below are target outcomes for field validation and are not presented as independently verified results yet.</p>
-  </div>
-  <div class="benefits-grid">
-    <div class="benefit">
-      <div class="benefit-val">−30%</div>
-      <h3>Inspection Time</h3>
-      <p>Target reduction in inspection time through camera, visual, voice, and automated documentation support.</p>
-    </div>
-    <div class="benefit">
-      <div class="benefit-val">−40%</div>
-      <h3>Reworks & Waste</h3>
-      <p>Target reduction in avoidable rework and material waste through earlier deviation detection.</p>
-    </div>
-    <div class="benefit">
-      <div class="benefit-val">100%</div>
-      <h3>Documented Deviations</h3>
-      <p>Target documentation coverage for detected deviations, with time, project context, and supporting media.</p>
-    </div>
-    <div class="benefit">
-      <div class="benefit-val">×3</div>
-      <h3>Faster Decisions</h3>
-      <p>Target improvement in decision speed through concise on-site guidance and shared project context.</p>
-    </div>
-  </div>
-</section>
-
-<!-- TECH -->
-<section class="tech">
-  <div class="section-tag">Technology</div>
-  <div class="section-title">Under the Hood</div>
-  <p class="section-sub" style="margin-top:.5rem">Camera-first computer vision, optional AR and depth features, controlled continuous learning, and Bluetooth-connected wearable assistance — unified in a sensor-adaptive mobile platform.</p>
-  <div class="tech-chips">
-    <span class="chip">Computer Vision</span>
-    <span class="chip">Augmented Reality (AR)</span>
-    <span class="chip">SeeBuild AI Engine</span>
-    <span class="chip">Real-time Object Detection</span>
-    <span class="chip">Voice Interface</span>
-    <span class="chip">Cloud API</span>
-    <span class="chip">Edge Processing</span>
-    <span class="chip">Country-Aware Building Codes</span>
-    <span class="chip">Engineering Memory</span>
-    <span class="chip">Automated Documentation</span>
-    <span class="chip">Controlled Continuous Learning</span>
-    <span class="chip">Bluetooth Wearable Assistance</span>
-    <span class="chip">Smartwatch Vibration Alerts</span>
-    <span class="chip">Smart Glasses &amp; Headsets</span>
-    <span class="chip">Wide Device Compatibility</span>
-  </div>
-</section>
-
-<!-- BOOK -->
-<section class="book-section">
-  <div class="centered">
-    <div class="section-tag">The Book</div>
-    <div class="section-title">The Philosophy Behind SeeBuild</div>
-    <p class="section-sub">Before the product — a mindset. The book describes how SeeBuild AI thinks, observes, and works alongside builders on site.</p>
-  </div>
-  <div class="book-card">
-    <div class="book-icon">📖</div>
-    <div class="book-info">
-      <h3>SeeBuild: I See What I Build</h3>
-      <p>
-        An engineering mindset on the construction site. Explores how control becomes
-        part of observation — not a delayed procedure. Lays out the philosophy that drives
-        the SeeBuild AI: context over data, clarity over complexity, human judgment at the center.
-        <br /><strong style="color:var(--text)">By Andrii Drozdovskyi — available on Amazon.</strong>
-      </p>
-      <a href="https://www.amazon.com/dp/B0GT6M2ZDH" target="_blank" rel="noopener noreferrer">
-        Read on Amazon →
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- IP -->
-<section class="ip-section">
-  <div class="centered">
-    <div class="section-tag">Intellectual Property</div>
-    <div class="section-title">Protected & Building Globally</div>
-  </div>
-  <div class="ip-badges">
-    <div class="ip-badge">
-      <span class="ip-icon">🇺🇦</span>
-      <span>Trademark registration in progress — Ukraine</span>
-    </div>
-    <div class="ip-badge">
-      <span class="ip-icon">🌐</span>
-      <span>International patent application filed — WIPO</span>
-    </div>
-    <div class="ip-badge">
-      <span class="ip-icon">©</span>
-      <span>Concept & book authored by Andrii Drozdovskyi</span>
-    </div>
-  </div>
-</section>
-
-<!-- INVEST / PARTNER -->
-<section class="invest" id="invest">
-  <div class="centered">
-    <div class="section-tag">Opportunity</div>
-    <div class="section-title">Join the Future of Construction</div>
-    <p class="section-sub">SeeBuild is built to be a global platform. The construction industry is a multi-trillion dollar market — and quality control is still done manually. That's the gap SeeBuild fills.</p>
-  </div>
-  <div class="invest-grid">
-    <div class="invest-card">
-      <div class="invest-icon">💼</div>
-      <div class="invest-label">Investors</div>
-      <h3>Pre-Seed Investment</h3>
-      <p>Get in at the ground floor of a patent-pending AI + AR construction platform with a working mobile foundation, a published book, and a founder with 20+ years on real construction sites.</p>
-    </div>
-    <div class="invest-card">
-      <div class="invest-icon">🤝</div>
-      <div class="invest-label">Corporations</div>
-      <h3>Strategic Partnership</h3>
-      <p>Large construction firms and tech companies can integrate SeeBuild into existing workflows or co-develop specialized vertical solutions.</p>
-    </div>
-    <div class="invest-card">
-      <div class="invest-icon">📄</div>
-      <div class="invest-label">Licensing</div>
-      <h3>License the Technology</h3>
-      <p>Interested in deploying SeeBuild under your brand or within your platform? Licensing options available for regional and global partners.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ROADMAP -->
-<section id="roadmap" style="background: var(--surface2);">
-  <div class="section-tag">Roadmap</div>
-  <div class="section-title">Where We're Headed</div>
-  <div class="roadmap-list">
-    <div class="roadmap-item">
-      <div class="roadmap-q">2026</div>
-      <div>
-        <h3>Android Prototype</h3>
-        <p>We built an Android prototype with a camera interface, voice controls and multilingual support. We also began testing how to match site images to project drawings.</p>
-      </div>
-      <span class="roadmap-badge done">Completed</span>
-    </div>
-    <div class="roadmap-item active">
-      <div class="roadmap-q">2027</div>
-      <div>
-        <h3>Wall Checks &amp; Voice Guidance</h3>
-        <p>We’re developing a way to compare a wall’s position with the project drawing. The goal is to tell builders where the wall differs from the plan or ask for another view when the measurement is uncertain.</p>
-      </div>
-      <span class="roadmap-badge now">Current</span>
-    </div>
-    <div class="roadmap-item">
-      <div class="roadmap-q">Next</div>
-      <div>
-        <h3>Closed Field Pilot</h3>
-        <p>We plan to compare SeeBuild’s measurements with independent checks on active construction sites. We’ll track missed deviations and false alerts, and ask crews how useful the voice prompts are.</p>
-      </div>
-      <span class="roadmap-badge later">Planned</span>
-    </div>
-    <div class="roadmap-item">
-      <div class="roadmap-q">Later</div>
-      <div>
-        <h3>International Rollout &amp; Licensing</h3>
-        <p>Pilot results will guide plans for licensing, support for local building standards, BIM integration and wearable devices.</p>
-      </div>
-      <span class="roadmap-badge later">Future</span>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section class="contact" id="contact">
-  <div class="centered">
-    <div class="section-tag">Contact</div>
-    <div class="section-title">Let's Build Something Together</div>
-    <p class="section-sub">Whether you're an investor, a strategic partner, or want to license the technology — reach out and let's talk.</p>
-  </div>
-  <div class="contact-wrap">
-    <form
-      action="https://formspree.io/f/mvznoodn"
-      method="POST"
-    >
-      <input type="hidden" name="_subject" value="SeeBuild — New Inquiry" />
-      <div class="form-group">
-        <label for="name">Full Name</label>
-        <input type="text" id="name" name="name" placeholder="John Smith" required />
-      </div>
-      <div class="form-group">
-        <label for="company">Company / Organization</label>
-        <input type="text" id="company" name="company" placeholder="BuildCorp Ltd." />
-      </div>
-      <div class="form-group">
-        <label for="interest">I'm interested in</label>
-        <select id="interest" name="interest" required>
-          <option value="" disabled selected>Select an option</option>
-          <option>Investment (Pre-Seed)</option>
-          <option>Strategic Partnership</option>
-          <option>Technology Licensing</option>
-          <option>Pilot Program</option>
-          <option>Other</option>
-        </select>
-      </div>
-      <div class="form-group">
-        <label for="email">Email</label>
-        <input type="email" id="email" name="email" placeholder="john@buildcorp.com" required />
-      </div>
-      <div class="form-group">
-        <label for="message">Message (optional)</label>
-        <textarea id="message" name="message" rows="3" placeholder="Tell me more about what you have in mind..."></textarea>
-      </div>
-      <button type="submit" class="form-submit">Send Message →</button>
-      <p class="form-note">Replied within 24 hours. No spam.</p>
-    </form>
-  </div>
-</section>
-
-<!-- ABOUT -->
-<section style="background: var(--surface);">
-  <div class="centered">
-    <div class="section-tag">Founder</div>
-    <div class="section-title">The Person Behind SeeBuild</div>
-  </div>
-  <div class="about-wrap">
-    <div class="about-avatar">
-      <img src="photo.jpg" alt="Andrii Drozdovskyi — Founder of SeeBuild" />
-    </div>
-    <div class="about-text">
-      <h3>Andrii Drozdovskyi</h3>
-      <div class="about-role">Founder & Inventor · SeeBuild</div>
-      <p>
-        20+ years working in construction — on real sites, with real teams, facing real problems.
-        SeeBuild was born from that experience: a platform built by someone who has lived the
-        pain of late-detected errors, manual inspections, and preventable reworks.
-        Author of <em>"SeeBuild: I See What I Build"</em> — the engineering philosophy behind the AI.
-        Trademark application filed in Ukraine. International patent application filed with WIPO.
-        Open to investment, partnerships, and licensing.
-      </p>
-            <p>
-        SeeBuild has been accepted into the Autodesk Developer Network (ADN). As part of the project’s ongoing development, I have also completed several OpenAI training programs related to AI and deployment.
-      </p>
-      <div class="about-links">
-        <a href="mailto:andrii@seebuild.tech" class="about-link">✉ andrii@seebuild.tech</a>
-        <a href="https://www.amazon.com/dp/B0GT6M2ZDH" target="_blank" rel="noopener noreferrer" class="about-link">📖 Book</a>
-        <a href="#contact" class="about-link">💬 Get in Touch</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer>
-  <div class="footer-logo">
-    <img src="logo.png" alt="SeeBuild" />
-    <span class="footer-logo-text">SeeBuild</span>
-  </div>
-  <p>© 2026–2027 SeeBuild · I See What I Build · AI + AR Construction Quality Control</p>
-  <div class="footer-contact">
-    <a href="mailto:andrii@seebuild.tech">andrii@seebuild.tech</a>
-    <a href="https://www.amazon.com/dp/B0GT6M2ZDH" target="_blank" rel="noopener noreferrer">Book</a>
-    <a href="#contact">Contact</a>
-  </div>
-</footer>
-
+<details><summary><span data-uk="Геометрія та вибір наступного ракурсу">Geometry and the next camera angle</span></summary><p><span data-uk="Досліджуємо, як відновити масштаб за частково видимими орієнтирами в різних площинах. Коли знімок допускає два варіанти розташування конструкцій, шукаємо найменшу зміну ракурсу, яка допоможе їх розрізнити. Також перевіряємо, як скоротити обчислення зі збереженням результату.">We study how to recover scale from partially visible references across several planes. When two layouts could explain the same image, we look for the smallest change in viewpoint that could distinguish them. We also test ways to reduce computation without changing the result.</span></p></details>
+<details><summary><span data-uk="Як навчаємо й перевіряємо моделі">How we train and evaluate models</span></summary><p><span data-uk="Працюємо з прикладами кладки, арматури, опалубки, бетону, прорізів та інженерних мереж. Перевіряємо розмітку й розділяємо дані за майданчиками. Мета — знаходити більше справжніх об’єктів, зберігати попередні результати й не збільшувати кількість хибних спрацювань. Перед заміною моделі потрібна перевірка.">Our training work covers masonry, reinforcement, formwork, concrete, openings and utilities. We review labels and separate data by site. The aim is to find more real objects while preserving earlier results and keeping false detections down. We require validation before replacing a model.</span></p></details>
+<details><summary><span data-uk="Смартфони, датчики та носимі пристрої">Phones, sensors and wearables</span></summary><p><span data-uk="За основу беремо звичайну камеру смартфона. Досліджуємо, як акселерометр і гіроскоп допомагають відстежувати рух. Доступність ARCore і датчиків глибини залежить від пристрою. LiDAR, тепловізори, розумні окуляри й сповіщення на годиннику розглядаємо на перспективу.">Our baseline is a standard smartphone camera. We study how accelerometers and gyroscopes can help track motion. ARCore and depth sensors depend on device support. LiDAR, thermal cameras, smart glasses and watch alerts are longer-term possibilities.</span></p></details></section>
+<section id="trust"><div class="section-tag"><span data-uk="Принципи перевірки">Design principles</span></div><h2 class="section-title"><span data-uk="Відсутність сигналу не підтверджує відповідність">Silence does not confirm compliance</span></h2>
+<p><span data-uk="Проєктуємо три окремі результати перевірки. Остаточне рішення ухвалює відповідальний фахівець.">We’re designing three distinct outcomes. The person responsible for the work makes the final decision.</span></p>
+<div class="status-grid">
+<article class="status-card"><h3><span data-uk="У межах допуску">Within tolerance</span></h3><p><span data-uk="Увесь діапазон можливих значень лежить у межах проєктного допуску.">The full range of plausible measurements lies within the project tolerance.</span></p></article>
+<article class="status-card"><h3><span data-uk="Поза допуском">Outside tolerance</span></h3><p><span data-uk="Увесь діапазон виходить за допустимі межі. Перед виправленням потрібне незалежне контрольне вимірювання.">The full range falls outside the allowed limits. Check the position independently before making changes.</span></p></article>
+<article class="status-card"><h3><span data-uk="Недостатньо даних">Insufficient data</span></h3><p><span data-uk="Є сумніви щодо стіни, масштабу чи допуску або діапазон перетинає межу. Потрібен інший ракурс чи контрольний вимір.">The wall, scale or tolerance is uncertain, or the range crosses a limit. Obtain another view or measurement.</span></p></article>
+</div></section>
+<section id="results"><div class="section-tag"><span data-uk="Програмні перевірки · 1 січня 2027">Software checks · 1 January 2027</span></div><h2 class="section-title"><span data-uk="Що підтверджують тести">What the tests establish</span></h2>
+<div class="stats"><div><b>2 439</b><span data-uk="Тестів JVM пройдено · 2 пропущено · PR №514">JVM tests passed · 2 skipped · PR #514</span></div><div><b>2 239</b><span data-uk="Тестів Python пройдено · PR №513">Python tests passed · PR #513</span></div></div>
+<p><span data-uk="Це внутрішні звіти для двох різних версій коду. Зокрема, перевіряли обробку суперечливих показів і прив’язку даних до креслення. Ці числа не визначають точність вимірювання на будмайданчику.">These are internal reports for two different code revisions. They cover checks such as handling conflicting readings and keeping drawing references consistent. They do not measure accuracy on a construction site.</span></p>
+<details><summary><span data-uk="Що вимірюватимемо під час пілоту?">What will the pilot measure?</span></summary><p><span data-uk="Плануємо фіксувати пропущені відхилення, хибні сповіщення й перевірки без висновку. Порівняємо час перевірок, втрати матеріалів та обсяг переробок зі звичним процесом бригади. Запитаємо, чи допомогли голосові підказки.">We plan to record missed deviations, false alerts and inconclusive checks. We’ll compare inspection time, material waste and rework with the crew’s usual workflow, and ask whether spoken prompts helped.</span></p></details></section>
+<section id="roadmap"><div class="section-tag"><span data-uk="Дорожня карта">Roadmap</span></div><h2 class="section-title"><span data-uk="Від прототипу до випробувань">From prototype to field trials</span></h2><div class="roadmap-list">
+<div class="roadmap-item"><div class="roadmap-q">2026</div><div><h3><span data-uk="Прототип Android">Android prototype</span></h3><p><span data-uk="Камера, голосове керування та перші перевірки креслень.">Camera, voice controls and initial work with drawings.</span></p></div><span class="roadmap-badge done"><span data-uk="Завершено">Completed</span></span></div><div class="roadmap-item active"><div class="roadmap-q">2027</div><div><h3><span data-uk="Перевірка стін і голосові підказки">Wall checks and voice guidance</span></h3><p><span data-uk="Розробляємо зіставлення стін, перевірку масштабу й підказки для неоднозначних випадків.">Develop wall matching, scale checks and guidance for uncertain cases.</span></p></div><span class="roadmap-badge now"><span data-uk="Поточний етап">Current</span></span></div><div class="roadmap-item"><div class="roadmap-q"><span data-uk="Далі">Next</span></div><div><h3><span data-uk="Закритий пілот на будмайданчиках">Closed pilot on construction sites</span></h3><p><span data-uk="Зіставимо результати з незалежними вимірюваннями й зберемо відгуки бригад.">Compare results with independent measurements and collect feedback from crews.</span></p></div><span class="roadmap-badge later"><span data-uk="Заплановано">Planned</span></span></div><div class="roadmap-item"><div class="roadmap-q"><span data-uk="Згодом">Later</span></div><div><h3><span data-uk="Міжнародний запуск і ліцензування">International rollout and licensing</span></h3><p><span data-uk="За результатами пілоту визначимо пріоритети для інтеграції BIM, місцевих норм і нових ринків.">Pilot results will guide decisions about BIM integration, local standards and new markets.</span></p></div><span class="roadmap-badge later"><span data-uk="Перспектива">Future</span></span></div></div></section>
+<section id="founder"><div class="section-tag"><span data-uk="Розроблено в Україні">Developed in Ukraine</span></div><h2 class="section-title"><span data-uk="Засновник SeeBuild">The founder behind SeeBuild</span></h2>
+<div class="about-wrap"><div class="about-avatar"><img src="photo.jpg" alt="Andrii Drozdovskyi" loading="lazy"></div><div class="about-text"><h3><span data-uk="Андрій Дроздовський">Andrii Drozdovskyi</span></h3><p><span data-uk="За два десятиліття роботи на будівництві в Андрія виникло питання, з якого почався SeeBuild. Як допомогти бригаді помітити помилку, доки її легко виправити? Цей досвід Андрій поєднує з мобільною розробкою, комп’ютерним зором та інженерними дослідженнями.">Two decades on construction sites shaped a question behind SeeBuild. How can a crew catch an error while it is still easy to fix? Andrii brings that experience to mobile development, computer vision and engineering research.</span></p><a href="https://www.amazon.com/dp/B0GT6M2ZDH" rel="noopener noreferrer" target="_blank"><span data-uk="Книга">Book</span> · SeeBuild: I See What I Build ↗</a></div></div>
+<details><summary><span data-uk="Інтелектуальна власність">Intellectual property</span></summary><p><span data-uk="Подано міжнародну патентну заявку за процедурою PCT. Подання заявки не гарантує видачі патенту.">An international patent application has been filed under the Patent Cooperation Treaty (PCT). Filing an application does not guarantee a patent.</span></p></details></section>
+<section id="invest"><div class="section-tag"><span data-uk="Співпраця">Collaboration</span></div><h2 class="section-title"><span data-uk="Допоможіть перевірити SeeBuild на об’єкті">Help test SeeBuild on site</span></h2>
+<div class="status-grid">
+<article class="status-card"><h3><span data-uk="Будівельні бригади">Site teams</span></h3><p><span data-uk="Запропонуйте перевірку положення стіни, яку ваша бригада може незалежно проконтролювати.">Propose a wall layout check that your team can verify independently.</span></p></article>
+<article class="status-card"><h3><span data-uk="Технологічні партнери">Technology partners</span></h3><p><span data-uk="Обговорімо формати креслень, обладнання або майбутнє ліцензування.">Discuss drawing formats, devices or future licensing options.</span></p></article>
+<article class="status-card"><h3><span data-uk="Інвестори ранньої стадії">Early-stage investors</span></h3><p><span data-uk="Запитайте про прототип, дослідження та план випробувань на об’єктах.">Ask about the prototype, research and the plan for field validation.</span></p></article>
+</div><div class="hero-btns"><a class="btn-primary pilot" href="#contact"><span data-uk="Обговорити пілот">Join the pilot discussion</span></a><a class="btn-secondary" href="#contact"><span data-uk="Обговорити співпрацю">Discuss a partnership</span></a></div></section>
+<section id="faq"><div class="section-tag">FAQ</div><h2 class="section-title"><span data-uk="Часті запитання">Common questions</span></h2>
+<details><summary><span data-uk="Чи можна приймати роботи за допомогою SeeBuild?">Can I use SeeBuild for acceptance inspections?</span></summary><p><span data-uk="Прототип призначено для розробки й випробувань. Для приймання робіт використовуйте передбачені вимірювальні прилади та професійний контроль.">The prototype is for development and testing. Keep using the required surveying tools and professional inspections.</span></p></details>
+<details><summary><span data-uk="Чи завжди 20 мм — помилка?">Is 20 mm always an error?</span></summary><p><span data-uk="Ні. Допуск залежить від проєкту й конкретної конструкції. Зміщення на 20 мм — наш тестовий сценарій.">No. The permitted tolerance depends on the project and element. The 20 mm example is a test case.</span></p></details>
+<details><summary><span data-uk="Як долучитися до пілоту?">How can I join a pilot?</span></summary><p><span data-uk="Оберіть пілотну програму у формі й коротко опишіть тип будівництва та доступні контрольні виміри. Умови узгодимо електронною поштою до початку робіт.">Choose Pilot Program in the form and briefly describe the type of construction and available reference measurements. We’ll discuss the scope by email before any site work.</span></p></details></section>
+<section id="contact" class="contact"><div class="section-tag"><span data-uk="Контакти">Contact</span></div><h2 class="section-title"><span data-uk="Напишіть команді SeeBuild">Write to SeeBuild</span></h2>
+<p><span data-uk="Заповніть форму або напишіть на">Use the form or email</span> <a href="mailto:andrii@seebuild.tech">andrii@seebuild.tech</a></p>
+<div class="contact-wrap"><form action="https://formspree.io/f/mvznoodn" method="POST">
+<input type="hidden" name="_subject" value="SeeBuild — New Inquiry">
+<label for="name"><span data-uk="Ім’я та прізвище">Full name</span> *</label><input id="name" name="name" autocomplete="name" required>
+<label for="company"><span data-uk="Організація (за бажанням)">Organisation (optional)</span></label><input id="company" name="company" autocomplete="organization">
+<label for="interest"><span data-uk="Тема">Topic</span> *</label><select id="interest" name="interest" required>
+<option value="" data-uk="Оберіть тему">Select a topic</option><option value="Pilot Program" data-uk="Пілотна програма">Pilot Program</option><option value="Investment (Pre-Seed)" data-uk="Інвестиції">Investment</option><option value="Strategic Partnership" data-uk="Партнерство">Partnership</option><option value="Technology Licensing" data-uk="Ліцензування">Licensing</option><option value="Other" data-uk="Інше">Other</option></select>
+<label for="email">Email *</label><input id="email" name="email" type="email" autocomplete="email" required>
+<label for="message"><span data-uk="Повідомлення (за бажанням)">Message (optional)</span></label><textarea rows="4" id="message" name="message"></textarea>
+<p class="form-note"><span data-uk="Formspree передає введені дані SeeBuild для відповіді на звернення. Не додавайте конфіденційних креслень, адрес об’єктів і персональних даних інших людей.">Formspree forwards your details to SeeBuild so we can reply. Please leave out confidential plans, addresses and personal data about others.</span></p>
+<button class="form-submit" type="submit"><span data-uk="Надіслати повідомлення">Send message</span> →</button></form>
+<details id="privacy"><summary><span data-uk="Конфіденційність і дані звернень">Privacy and contact data</span></summary><p><span data-uk="Форма надсилає ім’я, електронну адресу, тему й заповнені необов’язкові поля до Formspree. З питань обробки чи видалення звернення пишіть на andrii@seebuild.tech. Також можна звернутися безпосередньо електронною поштою без форми.">This form sends your name, email, topic and any optional fields to Formspree. For questions or to request removal of your message, email andrii@seebuild.tech. You can also contact us directly by email without using the form.</span></p><a href="https://formspree.io/legal/privacy-policy/"><span data-uk="Політика конфіденційності Formspree">Formspree privacy policy</span> ↗</a></details></div></section></main>
+<footer><a class="footer-logo" href="#top"><img src="logo.png" alt="">SeeBuild ↑</a><p>© 2026–<span id="year">2027</span> SeeBuild · I See What I Build</p><div class="footer-contact"><a href="#faq">FAQ</a><a href="#privacy"><span data-uk="Конфіденційність">Privacy</span></a><a href="mailto:andrii@seebuild.tech">andrii@seebuild.tech</a></div></footer>
 <script>
-  // Burger menu
-  const burger = document.getElementById('burger');
-  const navLinks = document.getElementById('navLinks');
-  burger.addEventListener('click', () => navLinks.classList.toggle('open'));
-  navLinks.querySelectorAll('a').forEach(a =>
-    a.addEventListener('click', () => navLinks.classList.remove('open'))
-  );
-</script>
-
-</body>
-</html>
+const $=id=>document.getElementById(id);
+const nav=$('navLinks'),burger=$('burger'),topics=$('interest');
+function menu(open){nav.classList.toggle('open',open);burger.setAttribute('aria-expanded',String(open))}
+burger.onclick=()=>menu(!nav.classList.contains('open'));
+document.addEventListener('click',e=>{if(!burger.contains(e.target))menu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){menu(false);burger.focus()}});
+const labels=Array.from(document.querySelectorAll('[data-uk]'),el=>[el,el.textContent]);
+const links=document.querySelectorAll('.langs a'),title=document.title,desc=document.querySelector('meta[name="description"]'),original=desc.content;
+function language(lang){
+ const uk=lang==='uk';
+ document.documentElement.lang=uk?'uk':'en';
+ for(const [el,en] of labels)el.textContent=uk?el.dataset.uk:en;
+ for(const link of links){if(link.lang===document.documentElement.lang)link.setAttribute('aria-current','true');else link.removeAttribute('aria-current')}
+ document.title=uk?'SeeBuild — Перевірка стін на Android | I See What I Build':title;
+ desc.content=uk?'Прототип SeeBuild для Android. Дослідження зіставлення стін із кресленнями й підготовка пілотних випробувань на будівництві.':original;
+}
+function init(){const l=new URLSearchParams(location.search).get('lang');language(l||(navigator.language.startsWith('uk')?'uk':'en'));if(location.hash==='#privacy')$('privacy').open=true}
+init();
+for(const link of links)link.onclick=e=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();history.pushState(null,'','?lang='+link.lang+location.hash);language(link.lang)};
+window.addEventListener('popstate',init);
+window.addEventListener('hashchange',()=>{if(location.hash==='#privacy')$('privacy').open=true});
+document.querySelector('a[href="#privacy"]').onclick=()=>{$('privacy').open=true};
+for(const a of document.querySelectorAll('.pilot'))a.onclick=()=>{topics.value='Pilot Program'};
+document.querySelector('#invest .btn-secondary').onclick=()=>{topics.value='Strategic Partnership'};
+$('year').textContent=Math.max(2027,new Date().getFullYear());
+</script></body></html>
